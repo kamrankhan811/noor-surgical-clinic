@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": true,
+		"layout": { "contentSize": "760px", "wideSize": "1200px" },
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "navy", "name": "Navy", "color": "#011d4a" },
+				{ "slug": "deep-blue", "name": "Deep blue", "color": "#0b2c66" },
+				{ "slug": "action-blue", "name": "Action blue", "color": "#1857c8" },
+				{ "slug": "sky", "name": "Sky", "color": "#7fb2ec" },
+				{ "slug": "light-blue", "name": "Light blue", "color": "#dcebfb" },
+				{ "slug": "pale-blue", "name": "Pale blue", "color": "#f3f8fe" },
+				{ "slug": "ink", "name": "Text", "color": "#0e1e38" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#46587a" },
+				{ "slug": "white", "name": "White", "color": "#ffffff" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{ "slug": "body", "name": "Inter", "fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" },
+				{ "slug": "heading", "name": "Montserrat", "fontFamily": "Montserrat, Inter, system-ui, sans-serif" }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "#ffffff", "text": "#0e1e38" },
+		"typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "17px", "lineHeight": "1.6" },
+		"elements": {
+			"heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--heading)" }, "color": { "text": "#011d4a" } },
+			"link": { "color": { "text": "#1857c8" } },
+			"button": { "color": { "background": "#1857c8", "text": "#ffffff" }, "border": { "radius": "8px" } }
+		}
+	}
+}
