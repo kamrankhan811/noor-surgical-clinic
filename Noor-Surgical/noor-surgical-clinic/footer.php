@@ -1,0 +1,9 @@
+<?php if(!defined('ABSPATH')) exit; ?>
+<footer class="site-footer"><div class="container footer-grid">
+<div class="footer-about"><a class="footer-brand" href="<?php echo esc_url(home_url('/')); ?>">Noor Surgical <span>Clinic</span></a><p>Clinical services in Lodhran including laboratory testing, X-ray, ultrasound, pharmacy and surgical patient care.</p><a class="footer-social" href="<?php echo esc_url(nsc_detail('facebook')); ?>" target="_blank" rel="noopener noreferrer" aria-label="Facebook page">f</a></div>
+<div><h3>Quick Links</h3><ul class="footer-links"><li><a href="<?php echo esc_url(home_url('/')); ?>">Home</a></li><li><a href="<?php echo esc_url(home_url('/about/')); ?>">About</a></li><li><a href="<?php echo esc_url(home_url('/services/')); ?>">Services</a></li><li><a href="<?php echo esc_url(home_url('/blog/')); ?>">Blog</a></li><li><a href="<?php echo esc_url(home_url('/contact-us/')); ?>">Contact Us</a></li></ul></div>
+<div><h3>Our Services</h3><ul class="footer-links"><?php foreach(nsc_services() as $s): ?><li><a href="<?php echo esc_url(home_url('/services/#'.$s['slug'])); ?>"><?php echo esc_html($s['title']); ?></a></li><?php endforeach; ?></ul></div>
+<div><h3>Get in Touch</h3><ul class="footer-contact"><li><a href="<?php echo esc_url(nsc_phone_link()); ?>"><?php echo esc_html(nsc_detail('phone')); ?></a></li><li><a href="mailto:<?php echo esc_attr(sanitize_email(nsc_detail('email'))); ?>"><?php echo esc_html(nsc_detail('email')); ?></a></li><li><?php echo esc_html(nsc_detail('address')); ?></li><li><?php echo esc_html(nsc_detail('hours')); ?></li></ul></div>
+</div><div class="container footer-bottom"><span>© <?php echo esc_html(wp_date('Y')); ?> Noor Surgical Clinic. All rights reserved.</span><span>Care • Diagnostics • Pharmacy</span></div></footer>
+<?php wp_footer(); ?>
+</body></html>
